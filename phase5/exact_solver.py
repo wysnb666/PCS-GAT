@@ -62,7 +62,6 @@ def brute_force_best_feasible_solution(
     edges = list(G.edges())
 
     best = nx.Graph()
-    best.add_nodes_from(nodes)
     best_covered = 0
 
     for r in range(len(edges) + 1):
